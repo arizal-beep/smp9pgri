@@ -1,0 +1,44 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+{
+    Schema::create('ppdb', function (Blueprint $table) {
+        $table->id();
+        $table->string('nama');
+        $table->string('email_murid');
+        $table->string('nisn')->unique();
+        $table->string('asal_sekolah');
+        $table->string('tempat_lahir');
+        $table->date('tgl_lahir');
+        $table->enum('jk', ['Laki-laki', 'Perempuan']);
+        $table->string('agama');
+        $table->text('alamat');
+        $table->string('nama_ayah');
+        $table->string('pekerjaan_ayah');
+        $table->string('nama_ibu');
+        $table->string('pekerjaan_ibu');
+        $table->string('no_hp');
+        $table->string('email_ortu');
+        $table->string('foto')->nullable();
+        $table->string('rapor')->nullable();
+        $table->timestamps();
+    });
+}
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('ppdb');
+    }
+};

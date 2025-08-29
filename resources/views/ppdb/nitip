@@ -1,0 +1,15 @@
+Route admin untuk melihat data pendaftar.
+
+Controller method index() untuk mengambil data dari database.
+
+View tabel daftar pendaftar (Bootstrap + DataTables opsional).
+
+kenapa tidak tersimpan fotonya di storages dan tidak bisa dicari dan diurutkan otomatis
+
+Tambahkan Notifikasi atau Email Konfirmasi untuk PPDB.
+
+Buat dashboard admin dengan statistik PPDB (jumlah pendaftar, yang sudah diverifikasi, yang menunggu).
+
+Tambahkan fitur verifikasi & status pendaftaran (Diterima, Ditolak, Menunggu).
+
+Integrasikan dengan WhatsApp Gateway kalau ingin notifikasi via WA.
